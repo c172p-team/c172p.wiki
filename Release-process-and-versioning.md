@@ -30,7 +30,7 @@ Note that `git commit` uses `-S` (uppercase), while `git tag` uses `-s` (lowerca
 
 Freezing consists of updating `<aircraft-version>`, creating a tag and pushing it to the remote repository on Github:
 
-1. Make sure your current branch is `master`. Open `c172p-set.xml` and set `<aircraft-version>` to the new version of the next upcoming release: "3.8". Commit this change with the following commit message: "Version 3.8" (Add `-S` to `git commit` to sign the commit with your GPG key if you have one).
+1. Make sure your current branch is `master`. Open `c172p-set.xml` and set `<aircraft-version>` to the new version of the next upcoming release: "3.8". Commit and push this change with the following commit message: "Version 3.8" (Add `-S` to `git commit` to sign the commit with your GPG key if you have one).
 
 2. Add a freeze tag to the last commit a couple of days before December 17th or June 17th. Add a tag with the version number of the next actual release. Make sure the minor number is even and that your current branch is `master`. If the current development version is 3.7.0, then the freeze tag will be: `freeze/3.8.0`.
 
@@ -79,6 +79,6 @@ This whole process must be done several days before 17th of January of July. Aro
    git checkout master
 ```
 
-4. Increment the version number to the next development version. This means the new version has an odd minor number. Make sure with `git branch` or `git status` that the current branch is `master`. Open `c172p-set.xml` and set `<aircraft-version>` to the new development version: "3.9". Commit this change with the following commit message: "Version 3.9" (Add `-S` to `git commit` to sign the commit with your GPG key if you have one).
+4. Increment the version number to the next development version. This means the new version has an odd minor number. Make sure with `git branch` or `git status` that the current branch is `master`. Open `c172p-set.xml` and set `<aircraft-version>` to the new development version: "3.9". Commit and push this change with the following commit message: "Version 3.9" (Add `-S` to `git commit` to sign the commit with your GPG key if you have one).
 
 5. Go to the [tags page on Github](https://github.com/Juanvvc/c172p-detailed/tags) and add release notes to tag `version/3.8.0`.
