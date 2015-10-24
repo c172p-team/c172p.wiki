@@ -80,3 +80,5 @@ This whole process must be done several days before 17th of January of July. Aro
 ```
 
 4. Increment the version number to the next development version. This means the new version has an odd minor number. Make sure with `git branch` or `git status` that the current branch is `master`. Open `c172p-set.xml` and set `<aircraft-version>` to the new development version: "3.9". Commit this change with the following commit message: "Version 3.9" (Add `-S` to `git commit` to sign the commit with your GPG key if you have one).
+
+5. Go to the [tags page on Github](https://github.com/Juanvvc/c172p-detailed/tags) and add release notes to tag `version/3.8.0`.
