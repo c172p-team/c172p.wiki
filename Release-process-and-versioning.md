@@ -1,3 +1,5 @@
+This wiki page is used by the current or future release manager to learn and know how to do a release. It is not of any interest to other developers or users.
+
 # Versioning
 
 We follow FlightGear's versioning scheme: development versions have an odd minor number, for example, 3.7.0, and actual releases get an even number, for example, 3.8.0. After having created a new release for 3.8.0, the next development version gets an odd minor number again: 3.9.0.
