@@ -24,6 +24,8 @@ git config --local user.signingkey AABBCCDD
 
 Where `AABBCCDD` is the ID of your actual key.
 
+Note that `git commit` uses `-S` (uppercase), while `git tag` uses `-s` (lowercase).
+
 ## Freezing `master`
 
 Freezing consists of updating `<aircraft-version>`, creating a tag and pushing it to the remote repository on Github:
