@@ -34,6 +34,8 @@ Note that `git commit` uses `-S` (uppercase), while `git tag` uses `-s` (lowerca
 
 We have to tag the latest commit in `master` and create a new branch. This new branch is used by the core developers of FlightGear and added to FGData. Any critical bug fixes for this release should be added to this new branch, as well as to master.
 
+For the examples below, we assume that the current development version is "2016.3-git", the new released version is "2016.3", and the next development version is "2016.4-git".
+
 This whole process must be done several days before the dates mentioned above. Around this day, the core developers of FlightGear will wake up and try to copy the new release branch to FGData. If you are too late, their behavior is undefined. It is very unlikely to get any notification from them.
 
 1. Make sure your current branch is `master` and that `<aircraft-version>` in `c172p-set.xml` contains the version number of the current development version, for example: "2016.3-git".
