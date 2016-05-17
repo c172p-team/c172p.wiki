@@ -32,7 +32,7 @@ Note that `git commit` uses `-S` (uppercase), while `git tag` uses `-s` (lowerca
 
 ## Release a new version
 
-Releasing a new version is a bit more difficult: we have to tag the latest commit in `master` and create a new branch. This new branch is used by the core developers of FlightGear and added to FGData. Any critical bug fixes for this release should be added to this new branch, as well as to master.
+We have to tag the latest commit in `master` and create a new branch. This new branch is used by the core developers of FlightGear and added to FGData. Any critical bug fixes for this release should be added to this new branch, as well as to master.
 
 This whole process must be done several days before the dates mentioned above. Around this day, the core developers of FlightGear will wake up and try to copy the new release branch to FGData. If you are too late, their behavior is undefined. It is very unlikely to get any notification from them.
 
