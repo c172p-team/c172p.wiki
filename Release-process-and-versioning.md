@@ -72,4 +72,4 @@ This whole process must be done several days before the dates mentioned above. A
 
 6. Update the version number to the next development version, 2016.4-git. Make sure with `git branch` or `git status` that the current branch is `master`. Open `c172p-set.xml` and set `<aircraft-version>` to the new development version: "2016.4-git". Commit and push this change with the following commit message: "Version 2016.4-git" (Add `-S` to `git commit` to sign the commit with your GPG key if you have one).
 
-7. Go to the [tags page on Github](https://github.com/Juanvvc/c172p-detailed/tags) and add release notes to tag `version/2016.4`.
+7. Go to the [tags page on Github](https://github.com/Juanvvc/c172p-detailed/tags) and add release notes to tag `version/2016.3`.
