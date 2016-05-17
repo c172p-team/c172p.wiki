@@ -10,11 +10,11 @@ Note that development versions are temporary and are not released. Their sole pu
 
 The release process consists of a few steps:
 
-1. Updating `NEWS.md`
+1. Update `NEWS.md`
 
-2. Updating and committing the version number of the new release
+2. Update and commit the version number of the new release
 
-3. Releasing a new version, which includes tagging the version commit and creating a branch based on the version commit (which should be in the `master` branch).
+3. Release a new version, which includes tagging the version commit and creating a branch based on the version commit (which should be in the `master` branch).
 
 Creating the release must be done a couple of days before May 17th, August 17th, November 17th, or January 17th.
 
@@ -34,7 +34,7 @@ Note that `git commit` uses `-S` (uppercase), while `git tag` uses `-s` (lowerca
 
 Releasing a new version is a bit more difficult: we have to tag the latest commit in `master` and create a new branch. This new branch is used by the core developers of FlightGear and added to FGData. Any critical bug fixes for this release should be added to this new branch, as well as to master.
 
-This whole process must be done several days before 17th of January of July. Around this day, the core developers of FlightGear will awake and try to copy the new release branch to FGData. If you are too late, their behavior is undefined. It is very unlikely to get any notification from them.
+This whole process must be done several days before the dates mentioned above. Around this day, the core developers of FlightGear will wake up and try to copy the new release branch to FGData. If you are too late, their behavior is undefined. It is very unlikely to get any notification from them.
 
 1. Make sure your current branch is `master` and that `<aircraft-version>` in `c172p-set.xml` contains the version number of the current development version, for example: "2016.3-git".
 
@@ -42,7 +42,7 @@ This whole process must be done several days before 17th of January of July. Aro
 
 3. Update the version number in `c172p-set.xml` to the release version number: "2016.3". Commit the change and use the following commit message: "Version 2016.3".
 
-4. Add a release tag to the last commit (which should be "Version 2016.3). Add a tag with the version number of the new actual release. If current development version is 2016.3-git, then the release tag will be: `version/2016.3`.
+4. Add a release tag to the last commit (which should be "Version 2016.3"). Add a tag with the version number of the new actual release. If current development version is 2016.3-git, then the release tag will be: `version/2016.3`.
 
    If you have a GPG key (if you are unsure, you do not have one), use the following command to create a GPG-signed tag:
 
