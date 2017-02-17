@@ -40,7 +40,7 @@ This whole process must be done several days before the dates mentioned above. A
 
 1. Make sure your current branch is `master` and that `<aircraft-version>` in `c172p-set.xml` contains the version number of the current development version, for example: "2016.3-git".
 
-2. Update `NEWS.md` and add a bullet list for the new version, 2016.3.
+2. Update `NEWS.md` and add a bullet list for the new version, 2016.3. Commit with commit message: "Update NEWS.md for 2016.3 release".
 
 3. Update the version number in `c172p-set.xml` to the release version number: "2016.3". Commit the change and use the following commit message: "Version 2016.3".
 
@@ -75,3 +75,17 @@ This whole process must be done several days before the dates mentioned above. A
 6. Update the version number to the next development version, 2016.4-git. Make sure with `git branch` or `git status` that the current branch is `master`. Open `c172p-set.xml` and set `<aircraft-version>` to the new development version: "2016.4-git". Commit and push this change with the following commit message: "Version 2016.4-git" (Add `-S` to `git commit` to sign the commit with your GPG key if you have one).
 
 7. Go to the [tags page on Github](https://github.com/Juanvvc/c172p-detailed/tags) and add release notes to tag `version/2016.3`.
+
+8. Create a new issue called "Gather a list of features and bugs we fixed in 2016.4" with the following content:
+
+    ```
+We should gather a list of all the new features, major changes, and bugs we fixed. Please create a list (use \* to create bullet points) here.
+
+* TODO
+
+Do not forget to update `NEWS.md` before creating the release. See https://github.com/c172p-team/c172p-detailed/wiki/Release-process-and-versioning
+```
+
+    Make sure to add a "help wanted" label.
+
+9. Notify Stuart Buchanan on the mailing list that he can merge the new branch to FGDATA.
