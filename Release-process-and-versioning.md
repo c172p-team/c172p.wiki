@@ -88,4 +88,4 @@ Do not forget to update `NEWS.md` before creating the release. See https://githu
 
     Make sure to add a "help wanted" label.
 
-9. Notify Stuart Buchanan on the mailing list that he can merge the new branch to FGDATA.
+9. Notify Stuart Buchanan ([**@stuartbuchanan**](https://github.com/stuartbuchanan)) on the mailing list that he can merge the new branch to FGDATA.
