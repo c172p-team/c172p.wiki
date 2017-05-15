@@ -70,7 +70,7 @@ This whole process must be done several days before the dates mentioned above. A
    git checkout -b release/2016.3
    git push -u origin release/2016.3
    git checkout master
-```
+   ```
 
 6. Update the version number to the next development version, 2016.4-git. Make sure with `git branch` or `git status` that the current branch is `master`. Open `c172p-set.xml` and set `<aircraft-version>` to the new development version: "2016.4-git". Commit and push this change with the following commit message: "Version 2016.4-git" (Add `-S` to `git commit` to sign the commit with your GPG key if you have one).
 
@@ -78,14 +78,14 @@ This whole process must be done several days before the dates mentioned above. A
 
 8. Create a new issue called "Gather a list of features and bugs we fixed in 2016.4" with the following content:
 
-    ```
-We should gather a list of all the new features, major changes, and bugs we fixed. Please create a list (use \* to create bullet points) here.
-
-* TODO
-
-Do not forget to update `NEWS.md` before creating the release. See https://github.com/c172p-team/c172p-detailed/wiki/Release-process-and-versioning
-```
-
-    Make sure to add a "help wanted" label.
+   ```
+   We should gather a list of all the new features, major changes, and bugs we fixed. Please create a list (use \* to create bullet points) here.
+   
+   * TODO
+   
+   Do not forget to update `NEWS.md` before creating the release. See https://github.com/c172p-team/c172p-detailed/wiki/Release-process-and-versioning
+   ```
+   
+   Make sure to add a "help wanted" label.
 
 9. Notify Stuart Buchanan ([**@stuartbuchanan**](https://github.com/stuartbuchanan)) on the mailing list that he can merge the new branch to FGDATA.
