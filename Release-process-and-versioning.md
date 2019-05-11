@@ -83,7 +83,7 @@ This whole process must be done several days before the dates mentioned above. A
 
     (The list of features)
 
-    ***Fixes:**
+    **Fixes:**
 
     (The list of fixes)
     
