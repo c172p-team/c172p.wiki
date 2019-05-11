@@ -115,4 +115,6 @@ This whole process must be done several days before the dates mentioned above. A
    
    Make sure to add a "help wanted" label.
 
-9. Notify Stuart Buchanan ([**@stuartbuchanan**](https://github.com/stuartbuchanan)) on the mailing list that he can merge the new branch to FGDATA.
+9. Move any open issues on the `2018.3 features/release` milestones to the `Future features/release` or `2018.4 features/release` milestones. Finally close the `2018.3 features/release` milestones (they should be 100% complete).
+
+10. Notify Stuart Buchanan ([**@stuartbuchanan**](https://github.com/stuartbuchanan)) on the mailing list that he can merge the new branch to FGDATA.
