@@ -12,7 +12,7 @@ The release process consists of a few steps:
 
 1. Update `NEWS.md`
 
-2. Update and commit the version number of the new release
+2. Update and commit the version number of the new release in c172p-main.xml
 
 3. Release a new version, which includes tagging the version commit and creating a branch based on the version commit (which should be in the `master` branch).
 
